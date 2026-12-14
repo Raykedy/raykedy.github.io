@@ -19,7 +19,7 @@
 
   <meta
     property="og:description"
-    content="Слушайте аудиокнигу в Telegram или выберите удобную официальную площадку."
+    content="Слушайте аудиокнигу в YouTube или Telegram либо выберите удобную официальную площадку."
   />
 
   <meta property="og:type" content="website" />
@@ -161,7 +161,7 @@
 
     @media (min-width: 700px) {
       .buttons {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr;
       }
     }
 
@@ -186,6 +186,16 @@
       box-shadow: 0 12px 22px rgba(0, 0, 0, 0.32);
       background: var(--btn-hover);
     }
+
+    .btn-youtube, .btn-telegram {
+      gap: 12px;
+      border-radius: 999px;
+    }
+    .btn-youtube { background: #ff0033; }
+    .btn-youtube:hover { background: #d9002b; }
+    .btn-telegram { background: #229ed9; }
+    .btn-telegram:hover { background: #1687bf; }
+    .btn svg { width: 26px; height: 26px; flex-shrink: 0; }
 
     .faq h3 {
       margin: 0.8rem 0 0.6rem;
@@ -330,18 +340,18 @@
         <h2>Слушать аудиокнигу</h2>
 
         <p>
-          Выберите удобный способ прослушивания аудиокниги
-          «2051: Алгоритм Пробуждение».
+          Выберите удобную площадку и слушайте аудиокнигу.
         </p>
 
         <div class="buttons">
-          <a
-            class="btn"
-            href="https://t.me/raykedy2051"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Слушать
+          <a class="btn btn-youtube" href="https://youtu.be/PpS3vB4OtUU?si=XkMn-KxciYMk-2l0" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="22" height="16" rx="5" fill="white"/><path d="M10 8l6 4-6 4z" fill="#ff0033"/></svg>
+            Слушать в YouTube
+          </a>
+
+          <a class="btn btn-telegram" href="https://t.me/raykedy2051" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="white" d="M22 3L2 11l5 2 3 7 4-4 5 4 3-17z"/><path fill="#229ed9" d="M7 13L18 7l-8 9v4z"/></svg>
+            Слушать в Telegram
           </a>
 
           <a
@@ -354,18 +364,6 @@
       </div>
 
       <div class="faq">
-        <h3>Как это работает?</h3>
-
-        <p>
-          <strong>1.</strong>
-          Нажимаете кнопку «Слушать» и переходите в Telegram.
-        </p>
-
-        <p>
-          <strong>2.</strong>
-          Нажимаете кнопку «Скачать» и выбираете удобную официальную площадку.
-        </p>
-
         <div class="divider"></div>
 
         <h3>Что вас ждёт?</h3>
@@ -405,3 +403,4 @@
   </script>
 </body>
 </html>
+
